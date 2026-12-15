@@ -38,7 +38,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@main
         with:
           card: pin
-          options: 'username=Sophia-Community&repo=SophiApp&show_owner=true&bg_color=22272E&text_color=9F9F9F&title_color=9F9F9F&icon_color=9F9F9F'
+          options: 'username=farag2&repo=SophiApp-for-Windows&show_owner=true&bg_color=22272E&text_color=9F9F9F&title_color=9F9F9F&icon_color=9F9F9F'
           path: img/sophiapp.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
