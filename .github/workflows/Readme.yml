@@ -34,7 +34,7 @@ jobs:
           path: img/sophia-script.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: SophiApp statistics
+      - name: SophiApp for Windows statistics
         uses: stats-organization/github-readme-stats-action@main
         with:
           card: pin
