@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Dmitry Nefedov&#39;s GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 17575, Total Commits  (last year) : 1169, Total PRs: 81, Total Issues: 37, Contributed to (last year): 7</desc>
+        <desc id="descId">Total Stars Earned: 17579, Total Commits  (last year) : 1172, Total PRs: 81, Total Issues: 37, Contributed to (last year): 7</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 40.56161500644976;
+        stroke-dashoffset: 40.54798813501477;
       }
     }
   
