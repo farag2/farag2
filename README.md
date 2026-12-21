@@ -17,7 +17,7 @@ I do ❤️ automation.
 Currently working on:
 
 [![Stats](./img/sophia-script.svg)](https://github.com/farag2/Sophia-Script-for-Windows)
-[![Stats](./img/sophiapp.svg)](https://github.com/Sophia-Community/SophiApp)
+[![Stats](./img/sophiapp.svg)](https://github.com/farag2/SophiApp-for-Windows)
 
 ![line](https://capsule-render.vercel.app/api?type=rect&color=gradient&height=1)
 
